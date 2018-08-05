@@ -21,15 +21,15 @@
 * **`cd automation`**
 * **`git init`** *to initialise empty git repo*
 * **`git clone https://mtnmhn@bitbucket.org/mtnmhn/api-test-assurity.git`** **-to clone this repo **
-* **`cd assurityassignment`**
+* **`cd api-test-assurity`**
 * **`mvn clean `** and hit enter * ***You should see BUILD SUCCESS**
     
 ## Running the tests
 
 ### 1. From command line(**preferred**)
     Follow below step within Terminal or Command prompt from the root i.e your root should look like,
-    Windows :  C:\automation\selenium-bdd-> for windows  and
-    MAC     :  /Users/{username}/automation/selenium-bdd- for MAC [username is the current user]
+    Windows :  C:\automation\api-test-assurity-> for windows  and
+    MAC     :  /Users/{username}/automation/api-test-assurity for MAC [username is the current user]
 
 * Type **`mvn test verify`** and hit enter to start the test execution *
   >There are two tests altogether and one is set to FAIL intentionally.This is why you get BUILD FAILURE.
