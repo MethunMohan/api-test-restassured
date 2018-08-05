@@ -1,0 +1,44 @@
+package RestAssured;
+
+import com.jayway.jsonpath.Configuration;
+import io.restassured.response.Response;
+
+import org.hamcrest.Matchers;
+
+import static org.hamcrest.MatcherAssert.assertThat;
+import static com.jayway.jsonpath.matchers.JsonPathMatchers.hasJsonPath;
+
+import java.util.Map;
+
+/**
+ * Contains generic methods to validate the response i.e. response code,JSON Path Equals,Regex Matcher,Validate Header,Validate Cookie
+ * Please Note: Only methods required for assignment are present here
+ *
+ * @author methunmohan
+ */
+public class ResponseValidation {
+
+    public static Response response = SendRequest.response;
+
+    /**
+     * This method is used to validate if the actual response code is expected or not.
+     * Please Note: Logging is done here so that we can see the actual response in the console during execution
+     * @param statusCode
+     */
+    public static void validateResponseCode(int statusCode) {
+        response.then().log().all().statusCode(statusCode);
+    }
+
+    /**
+     * This method is used to validate if the response body contains the key value mappings we expect,
+     * Hamcrest Matchers are used here.
+     * @param dataMap
+     */
+    public static void validateJSONResponseEqualsExpected(Map<String, String> dataMap) {
+        Object json = Configuration.defaultConfiguration().jsonProvider().parse(response.asString());
+        for (String key : dataMap.keySet()) {
+            String value = dataMap.get(key);
+            assertThat(json, hasJsonPath(key, Matchers.hasToString(value)));
+        }
+    }
+}
