@@ -1,15 +1,16 @@
-#Assurity API Assignment
-This project is writen in JAVA using REST Assured and Cucumber.
+# Assurity API Assignment
 
-##Pre-requisites 
+>This project is writen in JAVA using REST Assured and Cucumber.
+
+## Pre-requisites 
     Below items should be installed in your machine before you proceed.
 * Java needs to be installed and environment variable JAVA_HOME should be set correctly to the JDK path.
 [See how to set up JAVA.](https://docs.oracle.com/cd/E19182-01/820-7851/inst_cli_jdk_javahome_t/)
-    >Check by running below command in command prompt or terminal
-    `java -version`
+     >Check by running below command in command prompt or terminal
+     > `java -version`
 * Maven needs to be installed on the system.[See how to set up Maven.](https://maven.apache.org/install.html)
      >Check by running below command in command prompt
-    `mvn -v`
+     > `mvn -v`
 * Install Git. [See how to set up Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * Install IntelliJ IDEA (not mandatory) [See how to set up Intellij IDEA](https://www.jetbrains.com/help/idea/install-and-set-up-product.html)
 
@@ -25,7 +26,7 @@ This project is writen in JAVA using REST Assured and Cucumber.
     
 ## Running the tests
 
-### 1.From command line(**preferred**)
+### 1. From command line(**preferred**)
     Follow below step within Terminal or Command prompt from the root i.e your root should look like,
     Windows :  C:\automation\selenium-bdd-> for windows  and
     MAC     :  /Users/{username}/automation/selenium-bdd- for MAC [username is the current user]
@@ -33,7 +34,7 @@ This project is writen in JAVA using REST Assured and Cucumber.
 * Type **`mvn test verify`** and hit enter to start the test execution *
   >There are two tests altogether and one is set to FAIL intentionally.This is why you get BUILD FAILURE.
 
-### 2.From IntelliJ IDEA
+### 2. From IntelliJ IDEA
 * File>Open> Navigate to pom.xml of this project 
 * Open class **"src/test/java/Runners/RunTests.java"**
 * Right click **RunTests** Class and select **Run 'RunTests'**
@@ -47,9 +48,10 @@ This project is writen in JAVA using REST Assured and Cucumber.
 * Click on the tab `Tags` in the right side corner, you will see **Tag Statistics**
 * Click on the tab `Steps` in the right side corner, you will see **Step Statistics**  
 
-## 2.If tests are run using IntelliJ IDEA
+### 2.If tests are run using IntelliJ IDEA
 * Only Native Cucumber Reports will be generated and found in the path `target/cucumber-custom-report/index.html`
 * Open `cucumber-custom-report/index.html` with Chrome, you will see native report.
+
 ## Test cases
 * Test cases are present under `Features/Categories.feature`
 * Test case with tag @positive covers the acceptance criteria of the assignment
