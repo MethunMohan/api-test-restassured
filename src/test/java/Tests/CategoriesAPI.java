@@ -25,7 +25,7 @@ public class CategoriesAPI {
 
     /**
      * This method is used to set up Categories URI for a particular Category ID
-     * @param categoryId
+     * @param categoryId Category Id to be passed
      */
     public String setUpCategoriesURL(int categoryId){
         String baseUri = EnvironmentUtills.getEnvironment();
@@ -37,7 +37,7 @@ public class CategoriesAPI {
     /**
      * This method is used to set up a Request Specification with all the necessary pre requisites
      * Also private variables URI and requestSpecification are set here.
-     * @param categoryId
+     * @param categoryId Category passed from feature file
      */
     public void setUpCategoriesRequestSpecification(int categoryId){
         URI = setUpCategoriesURL(categoryId);
@@ -56,7 +56,7 @@ public class CategoriesAPI {
 
     /**
      * This method is used to validate if the categories endpoint responds with the expected status code
-     * @param statusCode
+     * @param statusCode expected status code
      */
     public void validateCategoriesResponseCode(int statusCode){
         ResponseValidation.validateResponseCode(response,statusCode);
@@ -64,7 +64,7 @@ public class CategoriesAPI {
 
     /**
      * This method validates if the Name = "Carbon credits" and CanRelist = true
-     * @param datamap
+     * @param datamap key value pair of Json Path and expected value
      */
     public void validateResponseMatchesJSONPath(Map<String,String> datamap){
         ResponseValidation.validateJSONResponseEqualsExpected(response,datamap);

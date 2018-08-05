@@ -10,8 +10,8 @@ public class SetUpRequest {
 
     /**
      * This method adds up URI parameters which can be used to build a Request Specification
-     * @param baseURI
-     * @param basePath
+     * @param baseURI an absolute URI
+     * @param basePath resource path
      * @return
      */
     public static String addURIParameters(String baseURI, String basePath){

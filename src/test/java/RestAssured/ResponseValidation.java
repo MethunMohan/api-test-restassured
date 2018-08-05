@@ -19,9 +19,11 @@ import java.util.Map;
 public class ResponseValidation {
 
     /**
-     * This method is used to validate if the actual response code is expected or not.
+     * This method is used to validate if the actual response code is the expected one or not.
      * Please Note: Logging is done here so that we can see the actual response in the console during execution
-     * @param statusCode
+     * @param response response for which status code has to be validated
+     * @param statusCode expected status code
+     * @return
      */
     public static ValidatableResponse validateResponseCode(Response response, int statusCode) {
         return response.then().log().all().statusCode(statusCode);
@@ -31,6 +33,12 @@ public class ResponseValidation {
      * This method is used to validate if the response body contains the key value mappings we expect,
      * Hamcrest Matchers are used here.
      * @param dataMap
+     */
+    /**
+     * This method is used to validate if the response body contains the key value mappings we expect,
+     * Hamcrest Matchers are used here.
+     * @param response response which has to be checked
+     * @param dataMap key value pair of Json Path and expected value
      */
     public static void validateJSONResponseEqualsExpected(Response response,Map<String, String> dataMap) {
         Object json = Configuration.defaultConfiguration().jsonProvider().parse(response.asString());
