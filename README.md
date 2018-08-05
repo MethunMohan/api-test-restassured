@@ -20,7 +20,7 @@
 * **`mkdir automation`** *to create a new directory with name automation*
 * **`cd automation`**
 * **`git init`** *to initialise empty git repo*
-* **`git clone https://github.com/methun91/api-test-assurity.git`** **-to clone this repo **
+* **`git clone https://mtnmhn@bitbucket.org/mtnmhn/api-test-assurity.git`** **-to clone this repo **
 * **`cd assurityassignment`**
 * **`mvn clean `** and hit enter * ***You should see BUILD SUCCESS**
     
