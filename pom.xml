@@ -21,6 +21,7 @@
                    </execution>
                 </executions>
                 <configuration>
+                    <testFailureIgnore>true</testFailureIgnore>
                     <includes>
                         <include>RunTests.java</include>
                     </includes>
@@ -34,17 +35,18 @@
                 <executions>
                     <execution>
                         <id>execution</id>
-                        <phase>verify</phase>
+                        <phase>test</phase>
                         <goals>
                             <goal>generate</goal>
                         </goals>
                         <configuration>
+                            <include>RunTests.java</include>
                             <projectName>${artifactId}</projectName>
                             <outputDirectory>${project.build.directory}/site/cucumber-reports</outputDirectory>
                             <cucumberOutput>${project.build.directory}/cucumber.json</cucumberOutput>
-                            <skippedFails>true</skippedFails>
+                            <skippedFails>false</skippedFails>
                             <enableFlashCharts>false</enableFlashCharts>
-                            <buildNumber>-</buildNumber>
+                            <buildNumber>1</buildNumber>
                         </configuration>
                     </execution>
                 </executions>

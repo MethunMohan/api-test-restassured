@@ -12,15 +12,13 @@ import io.restassured.specification.RequestSpecification;
  */
 public class SendRequest {
 
-    public static Response response;
-
     /**
      * This method is used to do a HTTP GET using a previously build Request Specification
      * and sets the Response variable with a response which can be later validated.
      * Please Note: Logging is done so that we can see in the console if proper request if being sent
      * @param requestSpecification
      */
-    public static void HttpGetOnSpec(RequestSpecification requestSpecification){
-        response = RestAssured.given().log().all().spec(requestSpecification).when().get();
+    public static Response HttpGetOnSpec(RequestSpecification requestSpecification){
+         return RestAssured.given().log().all().spec(requestSpecification).when().get();
     }
 }

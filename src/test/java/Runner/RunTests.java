@@ -9,7 +9,7 @@ import org.junit.runner.RunWith;
 
 @CucumberOptions(
         format = {"pretty","html:target/cucumber-custom-report","json:target/cucumber.json"},
-        tags = {"@apitest"},
+        tags = {"@positive,@negative"},
         features = {"Features"},
         glue = {"Features","Steps"},
         monochrome = true
@@ -20,6 +20,4 @@ public class RunTests {
     public static void setup() {
         System.setProperty("targetEnvironment", "sandbox");
     }
-
-
 }

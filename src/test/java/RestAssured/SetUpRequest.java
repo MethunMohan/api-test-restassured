@@ -7,16 +7,14 @@ package RestAssured;
  * @author methunmohan
  */
 public class SetUpRequest {
-    public static String URI;
 
     /**
-     * This method adds URI parameters and stores it in the static variable URI which can be used to build a Request Specification
+     * This method adds up URI parameters which can be used to build a Request Specification
      * @param baseURI
      * @param basePath
      * @return
      */
     public static String addURIParameters(String baseURI, String basePath){
-        return URI = baseURI + basePath;
+        return baseURI + basePath;
     }
-
 }
