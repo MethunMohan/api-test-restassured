@@ -1,4 +1,4 @@
-package Utills;
+package utills;
 
 import cucumber.api.DataTable;
 

@@ -1,4 +1,4 @@
-package RestAssured;
+package restAssured;
 
 /**
  * Contains generic methods to setup a request i.e. setting up URI,Headers,Cookies,Body and holds static variables to be used in Test classess

@@ -1,4 +1,4 @@
-package Utills;
+package utills;
 
 /**
  * Contains methods dealing with Environment parameters are placed here

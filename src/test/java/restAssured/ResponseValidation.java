@@ -1,4 +1,4 @@
-package RestAssured;
+package restAssured;
 
 import com.jayway.jsonpath.Configuration;
 import io.restassured.response.Response;
@@ -26,7 +26,7 @@ public class ResponseValidation {
      * @return
      */
     public static ValidatableResponse validateResponseCode(Response response, int statusCode) {
-        return response.then().log().all().statusCode(statusCode);
+        return response.then().log().all().assertThat().statusCode(statusCode);
     }
 
     /**

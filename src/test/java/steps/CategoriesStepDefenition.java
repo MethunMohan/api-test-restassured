@@ -1,7 +1,7 @@
-package Steps;
+package steps;
 
-import Tests.CategoriesAPI;
-import Utills.DataUtills;
+import tests.CategoriesAPI;
+import utills.DataUtills;
 import cucumber.api.DataTable;
 import cucumber.api.java.en.Given;
 import cucumber.api.java.en.Then;

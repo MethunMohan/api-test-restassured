@@ -1,9 +1,9 @@
-package Tests;
+package tests;
 
-import RestAssured.ResponseValidation;
-import RestAssured.SendRequest;
-import RestAssured.SetUpRequest;
-import Utills.EnvironmentUtills;
+import restAssured.ResponseValidation;
+import restAssured.SendRequest;
+import restAssured.SetUpRequest;
+import utills.EnvironmentUtills;
 import io.restassured.builder.RequestSpecBuilder;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;

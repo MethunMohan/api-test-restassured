@@ -1,4 +1,4 @@
-package Runner;
+package runner;
 
 import cucumber.api.CucumberOptions;
 import cucumber.api.junit.Cucumber;
@@ -11,7 +11,7 @@ import org.junit.runner.RunWith;
         format = {"pretty","html:target/cucumber-custom-report","json:target/cucumber.json"},
         tags = {"@positive,@negative"},
         features = {"Features"},
-        glue = {"Features","Steps"},
+        glue = {"Features", "steps"},
         monochrome = true
 )
 
