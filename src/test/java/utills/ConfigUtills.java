@@ -22,8 +22,8 @@ public class ConfigUtills {
      */
     private static void loadProperties(String propertyfile){
         try {
-                InputStream propertiesfiles = new FileInputStream(propertyfile);
-                configParams.load(propertiesfiles);
+                InputStream properties = new FileInputStream(propertyfile);
+                configParams.load(properties);
         }
         catch (FileNotFoundException e){
             e.printStackTrace();
@@ -41,6 +41,6 @@ public class ConfigUtills {
      */
     public static String getProperty(String key){
         loadProperties("environment.properties");
-       return configParams.getProperty(key);
+        return configParams.getProperty(key);
     }
 }

@@ -1,4 +1,4 @@
-# Assurity API Assignment
+# RestAssured-BDD-Framework
 
 >This project is writen in JAVA using REST Assured and Cucumber.
 
@@ -20,16 +20,16 @@
 * **`mkdir automation`** *to create a new directory with name automation*
 * **`cd automation`**
 * **`git init`** *to initialise empty git repo*
-* **`git clone https://mtnmhn@bitbucket.org/mtnmhn/api-test-assurity.git`** **-to clone this repo **
-* **`cd api-test-assurity`**
+* **`git remote add origin git@bitbucket.org:mtnmhn/api-test-restassured.git`** **-to clone this repo **
+* **`cd api-test-restassured`**
 * **`mvn clean `** and hit enter * ***You should see BUILD SUCCESS**
     
 ## Running the tests
 
 ### 1. From command line(**preferred**)
     Follow below step within Terminal or Command prompt from the root i.e your root should look like,
-    Windows :  C:\automation\api-test-assurity-> for windows  and
-    MAC     :  /Users/{username}/automation/api-test-assurity for MAC [username is the current user]
+    Windows :  C:\automation\api-test-restassured-> for windows  and
+    MAC     :  /Users/{username}/automation/api-test-restassured for MAC [username is the current user]
 
 * Type **`mvn test verify`** and hit enter to start the test execution *
   >There are two tests altogether and one is set to FAIL intentionally.This is why you get BUILD FAILURE.
@@ -44,7 +44,7 @@
 ### 1.If tests are run using maven commands in command line.
 * Reports will be generated in the path `target/site/cucumber-reports/feature-overview.html`
 * Open `feature-overview.html` with Chrome, you will see **Feature Statistics**
-* Click on the link [Assurity Assignment - Categories Endpoint Validation]() you will see **Feature Report**
+* Click on the link [API Test - Categories Endpoint Validations]() you will see **Feature Report**
 * Click on the tab `Tags` in the right side corner, you will see **Tag Statistics**
 * Click on the tab `Steps` in the right side corner, you will see **Step Statistics**  
 
